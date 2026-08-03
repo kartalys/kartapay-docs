@@ -2,21 +2,34 @@ import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Translate, {translate} from '@docusaurus/Translate';
 
 export default function Home(): ReactNode {
   return (
     <Layout
-      title="KartaPay Developers"
-      description="Integrate payments with KartaPay">
+      title={translate({
+        id: 'homepage.title',
+        message: 'KartaPay Developers',
+      })}
+      description={translate({
+        id: 'homepage.description',
+        message: 'Integrate payments with KartaPay',
+      })}>
       <main style={{padding: '4rem 2rem', maxWidth: 960, margin: '0 auto'}}>
-        <Heading as="h1">KartaPay Developers</Heading>
-        <p>Everything you need to accept payments with KartaPay.</p>
+        <Heading as="h1">
+          <Translate id="homepage.heading">KartaPay Developers</Translate>
+        </Heading>
+        <p>
+          <Translate id="homepage.tagline">
+            Everything you need to accept payments with KartaPay.
+          </Translate>
+        </p>
         <div style={{display: 'flex', gap: '1rem', marginTop: '2rem'}}>
           <Link className="button button--primary button--lg" to="/guide/intro">
-            User Guide
+            <Translate id="homepage.userGuideButton">User Guide</Translate>
           </Link>
           <Link className="button button--secondary button--lg" to="/api/getting-started/authentication">
-            API Guide
+            <Translate id="homepage.apiGuideButton">API Guide</Translate>
           </Link>
         </div>
       </main>

@@ -1,0 +1,22 @@
+{
+  "title": {
+    "message": "KartaPay Developers",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Logo KartaPay",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.User Guide": {
+    "message": "Guide utilisateur",
+    "description": "Navbar item with label User Guide"
+  },
+  "item.label.API Guide": {
+    "message": "Guide API",
+    "description": "Navbar item with label API Guide"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}
