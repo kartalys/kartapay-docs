@@ -27,13 +27,14 @@ directement.
 
 | Terme | Signification |
 |---|---|
+| Tableau de bord (**Dashboard**) | L'interface web KartaPay où vous gérez votre compte marchand (voir [Aperçu du dashboard](./dashboard-overview)) |
 | Marchand | Votre compte professionnel dans KartaPay |
 | `clientId` | Un identifiant de rapprochement que vous générez pour faire correspondre un paiement KartaPay à votre propre commande/enregistrement |
 | `submitUrl` | L'URL de paiement KartaPay vers laquelle vous redirigez le client après la création d'un paiement |
 | `successUrl` / `cancelUrl` | URLs sur votre propre site vers lesquelles KartaPay redirige le client après approbation/annulation |
 | Webhook | Une requête HTTP POST que KartaPay envoie à votre serveur lorsque le statut d'un paiement change |
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 [Créez un compte marchand](./create-a-merchant-account) pour commencer, ou
 passez directement au [guide développeur](/api/getting-started/authentication)
 si vous avez déjà un compte.

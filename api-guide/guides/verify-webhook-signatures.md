@@ -90,7 +90,7 @@ Comparez le HMAC que vous avez calculé à la valeur de l'en-tête
 éviter les attaques par mesure de temps. Ne faites confiance au contenu que
 si les valeurs correspondent exactement.
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Consultez [Erreurs et idempotence](../errors-and-idempotency) pour gérer
 proprement les échecs de requête et les tentatives de nouvelle
 soumission.

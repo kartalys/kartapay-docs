@@ -24,7 +24,7 @@ réglé. Confirmez le statut final via le [webhook](./receive-webhooks)
 avant de traiter la commande.
 :::
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Passez à [Recevoir des webhooks](./receive-webhooks) pour obtenir le
 statut de paiement faisant foi.
 :::
