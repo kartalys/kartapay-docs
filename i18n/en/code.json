@@ -14,7 +14,7 @@
   "homepage.userGuideButton": {
     "message": "User Guide"
   },
-  "homepage.apiGuideButton": {
+  "homepage.developerGuideButton": {
     "message": "Developer Guide"
   },
   "homepage.card.userGuide.title": {
@@ -23,10 +23,10 @@
   "homepage.card.userGuide.description": {
     "message": "Create a merchant account, connect a payment provider, and set up your dashboard."
   },
-  "homepage.card.apiGuide.title": {
+  "homepage.card.developerGuide.title": {
     "message": "Developer Guide"
   },
-  "homepage.card.apiGuide.description": {
+  "homepage.card.developerGuide.description": {
     "message": "Authentication, creating payments, webhooks, and signature verification."
   },
   "homepage.card.apiReference.title": {

@@ -37,6 +37,6 @@ directement.
 
 :::tip[Étape suivante]
 [Créez un compte marchand](./create-a-merchant-account) pour commencer, ou
-passez directement au [guide développeur](/api/getting-started/authentication)
+passez directement au [guide développeur](/developer-guide/getting-started/authentication)
 si vous avez déjà un compte.
 :::

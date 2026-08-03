@@ -9,7 +9,7 @@
   },
   "link.item.label.Introduction": {
     "message": "Introduction",
-    "description": "The label of footer link with label=Introduction linking to /guide/intro"
+    "description": "The label of footer link with label=Introduction linking to /user-guide/intro"
   },
   "link.item.label.GitHub": {
     "message": "GitHub",

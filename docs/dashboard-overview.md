@@ -16,14 +16,14 @@ de bord KartaPay, qui comporte deux pages :
 
 - **Clés d'API** : créez une clé, qui vous fournit un **Client ID** et un
   **Client Secret** utilisés pour vous authentifier auprès de l'API
-  KartaPay (voir [Authentification](/api/getting-started/authentication)).
+  KartaPay (voir [Authentification](/developer-guide/getting-started/authentication)).
 - **Webhooks** : ajoutez un ou plusieurs **webhooks** pour recevoir les
   mises à jour sur les changements de statut des paiements (voir [Recevoir
-  des webhooks](/api/guides/receive-webhooks)).
+  des webhooks](/developer-guide/guides/receive-webhooks)).
 
 Chaque webhook est sécurisé par une signature afin que vous puissiez
 vérifier que les événements proviennent bien de KartaPay — voir [Vérifier
-la signature des webhooks](/api/guides/verify-webhook-signatures).
+la signature des webhooks](/developer-guide/guides/verify-webhook-signatures).
 
 ## Section Modules
 

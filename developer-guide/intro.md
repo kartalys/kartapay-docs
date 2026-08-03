@@ -24,4 +24,4 @@ webhooks de confirmation.
 ## Référence
 
 - [Erreurs et idempotence](./errors-and-idempotency)
-- [Référence API](/api/category/référence-api)
+- [Référence API](/developer-guide/category/référence-api)

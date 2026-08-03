@@ -27,13 +27,13 @@ function HomepageHero() {
           </Translate>
         </p>
         <div className={styles.buttons}>
-          <Link className="button button--primary button--lg" to="/guide/">
+          <Link className="button button--primary button--lg" to="/user-guide/">
             <Translate id="homepage.userGuideButton">Guide utilisateur</Translate>
           </Link>
           <Link
             className="button button--secondary button--lg"
-            to="/api/">
-            <Translate id="homepage.apiGuideButton">Guide développeur</Translate>
+            to="/developer-guide/">
+            <Translate id="homepage.developerGuideButton">Guide développeur</Translate>
           </Link>
         </div>
       </div>
@@ -56,15 +56,15 @@ const quickLinks: QuickLink[] = [
     descriptionId: 'homepage.card.userGuide.description',
     descriptionDefault:
       "Créez un compte marchand, connectez un fournisseur de paiement et configurez votre tableau de bord.",
-    to: '/guide/',
+    to: '/user-guide/',
   },
   {
-    titleId: 'homepage.card.apiGuide.title',
+    titleId: 'homepage.card.developerGuide.title',
     titleDefault: 'Guide développeur',
-    descriptionId: 'homepage.card.apiGuide.description',
+    descriptionId: 'homepage.card.developerGuide.description',
     descriptionDefault:
       "Authentification, création de paiements, webhooks et vérification de signature.",
-    to: '/api/',
+    to: '/developer-guide/',
   },
   {
     titleId: 'homepage.card.apiReference.title',
@@ -72,7 +72,7 @@ const quickLinks: QuickLink[] = [
     descriptionId: 'homepage.card.apiReference.description',
     descriptionDefault:
       "Explorez chaque endpoint, ses paramètres et ses réponses.",
-    to: '/api/category/référence-api',
+    to: '/developer-guide/category/référence-api',
   },
 ];
 

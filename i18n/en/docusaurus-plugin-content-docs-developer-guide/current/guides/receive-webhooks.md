@@ -21,7 +21,7 @@ Signatures](./verify-webhook-signatures).
 ## Configure a webhook
 
 On the **Webhooks** page of the **Developer** section of your [KartaPay
-dashboard](/guide/dashboard-overview), add one or more webhook URLs. You
+dashboard](/user-guide/dashboard-overview), add one or more webhook URLs. You
 can register multiple webhooks to receive updates on payment status
 changes.
 

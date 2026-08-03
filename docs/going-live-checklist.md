@@ -12,13 +12,13 @@ staging vers la production. Vérifiez que :
       staging. Pour l'authentification, l'hôte est toujours
       `auth.kartapay.me` — assurez-vous que le **chemin** de l'URL est bien
       `/production/token`, et non `/staging/token` (voir
-      [Environnements](/api/getting-started/environments)).
+      [Environnements](/developer-guide/getting-started/environments)).
 - [ ] Vos points de terminaison `successUrl` et `cancelUrl` sont
       accessibles publiquement en HTTPS.
 - [ ] Votre point de terminaison webhook est accessible publiquement en
       HTTPS et accepte les requêtes HTTP POST.
 - [ ] Vous avez implémenté la [vérification de la signature des
-      webhooks](/api/guides/verify-webhook-signatures) — KartaPay n'ajoute
+      webhooks](/developer-guide/guides/verify-webhook-signatures) — KartaPay n'ajoute
       aucune couche de sécurité sur vos points de terminaison publics, cela
       relève de votre responsabilité.
 - [ ] Votre secret de webhook est stocké de manière sécurisée (par ex. un
