@@ -27,6 +27,7 @@ directement.
 
 | Terme | Signification |
 |---|---|
+| Tableau de bord (**Dashboard**) | L'interface web KartaPay où vous gérez votre compte marchand (voir [Aperçu du dashboard](./dashboard-overview)) |
 | Marchand | Votre compte professionnel dans KartaPay |
 | `clientId` | Un identifiant de rapprochement que vous générez pour faire correspondre un paiement KartaPay à votre propre commande/enregistrement |
 | `submitUrl` | L'URL de paiement KartaPay vers laquelle vous redirigez le client après la création d'un paiement |

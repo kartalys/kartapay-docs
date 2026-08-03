@@ -1,8 +1,9 @@
 ---
 sidebar_position: 4
+sidebar_label: Aperçu du dashboard
 ---
 
-# Aperçu du tableau de bord
+# Aperçu
 
 Deux sections du tableau de bord sont indispensables à l'intégration :
 **Développeur**, pour vos identifiants API et vos webhooks, et **Modules**,
