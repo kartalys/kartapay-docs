@@ -33,7 +33,7 @@ directement.
 | `successUrl` / `cancelUrl` | URLs sur votre propre site vers lesquelles KartaPay redirige le client après approbation/annulation |
 | Webhook | Une requête HTTP POST que KartaPay envoie à votre serveur lorsque le statut d'un paiement change |
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 [Créez un compte marchand](./create-a-merchant-account) pour commencer, ou
 passez directement au [guide développeur](/api/getting-started/authentication)
 si vous avez déjà un compte.

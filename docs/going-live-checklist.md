@@ -29,7 +29,7 @@ staging vers la production. Vérifiez que :
       création du paiement → approbation sur la page de paiement →
       redirection vers `successUrl` → réception du webhook.
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Une fois ces points confirmés, générez des identifiants de production
 depuis la page **Clés d'API** de la [section
 Développeur](./dashboard-overview) du tableau de bord de production.

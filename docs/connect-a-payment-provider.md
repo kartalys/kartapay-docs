@@ -17,7 +17,7 @@ Une fois connecté, le fournisseur devient immédiatement disponible comme
 option de paiement sur la page de paiement KartaPay présentée à vos
 clients — aucune configuration supplémentaire n'est nécessaire côté API.
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Passez à l'[aperçu du tableau de bord](./dashboard-overview) pour générer
 des identifiants API et configurer les webhooks.
 :::

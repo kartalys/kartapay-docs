@@ -28,7 +28,7 @@ Authorization: Bearer <access_token>
 Content-Type: application/json
 ```
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Passez à [Créer un paiement](../guides/create-a-payment) pour effectuer
 votre premier appel API.
 :::

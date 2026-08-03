@@ -21,7 +21,7 @@ production séparé avant de passer en production — voir la [checklist de
 mise en production](./going-live-checklist).
 :::
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Une fois votre compte créé et après vous être connecté, [connectez un
 fournisseur de paiement](./connect-a-payment-provider) pour lier les
 fournisseurs que vos clients utiliseront.

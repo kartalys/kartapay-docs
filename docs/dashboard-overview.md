@@ -30,7 +30,7 @@ Utilisée pour connecter des fournisseurs de paiement (Holo, MVola) à votre
 compte marchand — voir [Connecter un fournisseur de
 paiement](./connect-a-payment-provider).
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Passez en revue la [checklist de mise en production](./going-live-checklist)
 avant de basculer votre intégration en production.
 :::

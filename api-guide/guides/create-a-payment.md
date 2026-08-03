@@ -79,7 +79,7 @@ curl --request POST \
 Redirigez le client vers `data.billing.submitUrl` pour finaliser le
 paiement avec le fournisseur de son choix (par ex. Holo, MVola).
 
-:::tip Étape suivante
+:::tip[Étape suivante]
 Découvrez [Gérer l'annulation et l'approbation](./handle-cancel-and-approve)
 pour savoir ce qui se passe une fois le client sur la page de paiement.
 :::
