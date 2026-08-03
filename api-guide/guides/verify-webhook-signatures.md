@@ -4,8 +4,8 @@ sidebar_position: 4
 
 # Verify Webhook Signatures
 
-Verifying the `KartaPay-Signature` header is **highly recommended** before
-acting on a webhook payload.
+Verifying the `KartaPay-Signature` header is **required** before acting on
+a webhook payload.
 
 ## 1. Build the message string
 
@@ -30,6 +30,17 @@ Example message string:
 ```
 67928bcc4c9deaf5696a0942,f66d217e-22be-4e8c-a461-bcf9a355190a,de627e0d87fd2bdcdd7bf72b2c436379,1475,KMF,2025-01-23T18:34:58.846Z,completed
 ```
+
+:::warning Only these 7 fields are signed
+The signature covers **only** `id`, `merchantId`, `clientId`, `value`,
+`currency`, `submittedAt`, and `status`. Other fields present in the
+webhook body — `topic`, `timestamp`, `type`, `captured`, `providerId`,
+`source` (see [Receive Webhooks](./receive-webhooks)) — are **not**
+covered by the signature. Do not base security-sensitive decisions on
+those unsigned fields; rely on the signed `status` field, or make a
+separate authenticated API call to confirm state, if you need to trust
+information the signature doesn't cover.
+:::
 
 ## 2. Compute the HMAC-SHA256
 

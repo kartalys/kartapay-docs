@@ -7,7 +7,10 @@ sidebar_position: 5
 Before switching your integration from staging to production, confirm:
 
 - [ ] You are using the **production** base URLs (`api.kartapay.me`,
-      `auth.kartapay.me`, `dashboard.kartapay.me`) everywhere, not staging.
+      `dashboard.kartapay.me`) everywhere, not staging. For auth, the host
+      is always `auth.kartapay.me` — make sure the URL **path** is
+      `/production/token`, not `/staging/token` (see
+      [Environments & Base URLs](/api/getting-started/environments)).
 - [ ] Your `successUrl` and `cancelUrl` endpoints are publicly reachable
       over HTTPS.
 - [ ] Your webhook endpoint is publicly reachable over HTTPS and accepts
