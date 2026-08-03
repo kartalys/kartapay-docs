@@ -28,16 +28,11 @@ This command generates static content into the `build` directory and can be serv
 
 ## Deployment
 
-Using SSH:
+This site deploys automatically via GitHub Actions. Every push to `main`
+triggers [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml),
+which builds the site and publishes it to GitHub Pages using
+`actions/deploy-pages` (Pages source is set to "GitHub Actions" in repo
+settings).
 
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+There is no manual deploy step — do not push to a `gh-pages` branch or run
+a local deploy command.
