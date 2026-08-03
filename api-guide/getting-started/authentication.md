@@ -23,7 +23,7 @@ curl --location 'https://auth.kartapay.me/staging/token' \
 
 ```json
 {
-  "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCIgOiAi...",
+  "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJ...",
   "expires_in": 3600,
   "refresh_expires_in": 0,
   "token_type": "Bearer",
