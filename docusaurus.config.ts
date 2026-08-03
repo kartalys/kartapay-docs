@@ -33,7 +33,7 @@ const config: Config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'fr'],
   },
 
   markdown: {
@@ -46,6 +46,9 @@ const config: Config = {
       'classic',
       {
         docs: {
+          id: 'default',
+          path: 'docs',
+          routeBasePath: 'guide',
           sidebarPath: './sidebars.ts',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
@@ -56,6 +59,18 @@ const config: Config = {
           customCss: './src/css/custom.css',
         },
       } satisfies Preset.Options,
+    ],
+  ],
+
+  plugins: [
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'api-guide',
+        path: 'api-guide',
+        routeBasePath: 'api',
+        sidebarPath: './sidebarsApiGuide.ts',
+      },
     ],
   ],
 
@@ -72,9 +87,21 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
+          docsPluginId: 'default',
+          sidebarId: 'userGuideSidebar',
           position: 'left',
-          label: 'Docs',
+          label: 'User Guide',
+        },
+        {
+          type: 'docSidebar',
+          docsPluginId: 'api-guide',
+          sidebarId: 'apiGuideSidebar',
+          position: 'left',
+          label: 'API Integration Guide',
+        },
+        {
+          type: 'localeDropdown',
+          position: 'right',
         },
         {
           href: 'https://github.com/kartalys/kartapay-docs',
@@ -91,7 +118,7 @@ const config: Config = {
           items: [
             {
               label: 'Introduction',
-              to: '/docs/intro',
+              to: '/guide/intro',
             },
           ],
         },
