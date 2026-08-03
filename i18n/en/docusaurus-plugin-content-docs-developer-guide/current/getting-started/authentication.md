@@ -6,7 +6,7 @@ sidebar_position: 1
 
 KartaPay uses OAuth2 `client_credentials` (OIDC) for API authentication.
 Create a key on the **API Keys** page of the **Developer** section of your
-[KartaPay dashboard](/guide/dashboard-overview) to get a **Client ID** and
+[KartaPay dashboard](/user-guide/dashboard-overview) to get a **Client ID** and
 **Client Secret**.
 
 ## Request a token

@@ -68,7 +68,7 @@ const config: Config = {
         docs: {
           id: 'default',
           path: 'docs',
-          routeBasePath: 'guide',
+          routeBasePath: 'user-guide',
           sidebarPath: './sidebars.ts',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
@@ -86,10 +86,10 @@ const config: Config = {
     [
       '@docusaurus/plugin-content-docs',
       {
-        id: 'api-guide',
-        path: 'api-guide',
-        routeBasePath: 'api',
-        sidebarPath: './sidebarsApiGuide.ts',
+        id: 'developer-guide',
+        path: 'developer-guide',
+        routeBasePath: 'developer-guide',
+        sidebarPath: './sidebarsDeveloperGuide.ts',
         docItemComponent: '@theme/ApiItem',
         editUrl: 'https://github.com/kartalys/kartapay-docs/tree/main/',
       },
@@ -98,11 +98,11 @@ const config: Config = {
       'docusaurus-plugin-openapi-docs',
       {
         id: 'api-reference',
-        docsPluginId: 'api-guide',
+        docsPluginId: 'developer-guide',
         config: {
           payments: {
             specPath: 'openapi/openapi.json',
-            outputDir: 'api-guide/reference',
+            outputDir: 'developer-guide/reference',
             sidebarOptions: {
               groupPathsBy: 'tag',
             },
@@ -132,8 +132,8 @@ const config: Config = {
         },
         {
           type: 'docSidebar',
-          docsPluginId: 'api-guide',
-          sidebarId: 'apiGuideSidebar',
+          docsPluginId: 'developer-guide',
+          sidebarId: 'developerGuideSidebar',
           position: 'left',
           label: 'Guide développeur',
         },
@@ -156,7 +156,7 @@ const config: Config = {
           items: [
             {
               label: 'Introduction',
-              to: '/guide/',
+              to: '/user-guide/',
             },
           ],
         },

@@ -15,13 +15,13 @@ which has two pages:
 
 - **API Keys**: create a key, which gives you a **Client ID** and
   **Client Secret** used to authenticate against the KartaPay API (see
-  [Authentication](/api/getting-started/authentication)).
+  [Authentication](/developer-guide/getting-started/authentication)).
 - **Webhooks**: add one or more **webhooks** to receive updates on payment
-  status changes (see [Receive Webhooks](/api/guides/receive-webhooks)).
+  status changes (see [Receive Webhooks](/developer-guide/guides/receive-webhooks)).
 
 Each webhook is secured with a signature so you can verify that events
 genuinely came from KartaPay — see [Verify Webhook
-Signatures](/api/guides/verify-webhook-signatures).
+Signatures](/developer-guide/guides/verify-webhook-signatures).
 
 ## Modules section
 

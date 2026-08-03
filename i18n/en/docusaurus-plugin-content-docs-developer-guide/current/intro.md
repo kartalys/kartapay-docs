@@ -23,4 +23,4 @@ authentication, creating a payment, and receiving confirmation webhooks.
 ## Reference
 
 - [Errors and idempotency](./errors-and-idempotency)
-- [API Reference](/api/category/référence-api)
+- [API Reference](/developer-guide/category/référence-api)

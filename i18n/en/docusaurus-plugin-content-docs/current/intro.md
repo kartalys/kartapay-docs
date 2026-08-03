@@ -34,6 +34,6 @@ integrating each provider directly.
 
 :::tip Next step
 [Create a merchant account](./create-a-merchant-account) to get started, or
-jump straight to the [developer guide](/api/getting-started/authentication)
+jump straight to the [developer guide](/developer-guide/getting-started/authentication)
 if you already have an account.
 :::

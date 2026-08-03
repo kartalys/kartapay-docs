@@ -11,13 +11,13 @@ production. Confirm:
       `dashboard.kartapay.me`) everywhere, not staging. For auth, the host
       is always `auth.kartapay.me` — make sure the URL **path** is
       `/production/token`, not `/staging/token` (see
-      [Environments](/api/getting-started/environments)).
+      [Environments](/developer-guide/getting-started/environments)).
 - [ ] Your `successUrl` and `cancelUrl` endpoints are publicly reachable
       over HTTPS.
 - [ ] Your webhook endpoint is publicly reachable over HTTPS and accepts
       HTTP POST.
 - [ ] You have implemented [webhook signature
-      verification](/api/guides/verify-webhook-signatures) — KartaPay does
+      verification](/developer-guide/guides/verify-webhook-signatures) — KartaPay does
       not add a security layer on your public endpoints, this is your
       responsibility.
 - [ ] Your webhook secret is stored securely (e.g. a secrets manager), not

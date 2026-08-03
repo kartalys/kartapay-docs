@@ -1,0 +1,70 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.developerGuideSidebar.category.Prise en main": {
+    "message": "Getting Started",
+    "description": "The label for category 'Prise en main' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.category.Guides": {
+    "message": "Guides",
+    "description": "The label for category 'Guides' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.category.Référence API": {
+    "message": "API Reference",
+    "description": "The label for category 'Référence API' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.category.Référence API.link.generated-index.title": {
+    "message": "API Reference",
+    "description": "The generated-index page title for category 'Référence API' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.category.Payments": {
+    "message": "Payments",
+    "description": "The label for category 'Payments' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.category.Reporting": {
+    "message": "Reporting",
+    "description": "The label for category 'Reporting' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.category.Merchants": {
+    "message": "Merchants",
+    "description": "The label for category 'Merchants' in sidebar 'developerGuideSidebar'"
+  },
+  "sidebar.developerGuideSidebar.doc.Create a payment": {
+    "message": "Create a payment",
+    "description": "The label for the doc item 'Create a payment' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-create"
+  },
+  "sidebar.developerGuideSidebar.doc.Read payments": {
+    "message": "Read payments",
+    "description": "The label for the doc item 'Read payments' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-find-many"
+  },
+  "sidebar.developerGuideSidebar.doc.Read a payment": {
+    "message": "Read a payment",
+    "description": "The label for the doc item 'Read a payment' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-find-one"
+  },
+  "sidebar.developerGuideSidebar.doc.Cancel a payment": {
+    "message": "Cancel a payment",
+    "description": "The label for the doc item 'Cancel a payment' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-cancel"
+  },
+  "sidebar.developerGuideSidebar.doc.Submit a payment": {
+    "message": "Submit a payment",
+    "description": "The label for the doc item 'Submit a payment' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-submit"
+  },
+  "sidebar.developerGuideSidebar.doc.PaymentController_charge": {
+    "message": "PaymentController_charge",
+    "description": "The label for the doc item 'PaymentController_charge' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-charge"
+  },
+  "sidebar.developerGuideSidebar.doc.PaymentController_subscription": {
+    "message": "PaymentController_subscription",
+    "description": "The label for the doc item 'PaymentController_subscription' in sidebar 'developerGuideSidebar', linking to the doc reference/payment-controller-subscription"
+  },
+  "sidebar.developerGuideSidebar.doc.Get connected user payment reporting summary": {
+    "message": "Get connected user payment reporting summary",
+    "description": "The label for the doc item 'Get connected user payment reporting summary' in sidebar 'developerGuideSidebar', linking to the doc reference/reporting-controller-get-summary"
+  },
+  "sidebar.developerGuideSidebar.doc.Get current user merchant": {
+    "message": "Get current user merchant",
+    "description": "The label for the doc item 'Get current user merchant' in sidebar 'developerGuideSidebar', linking to the doc reference/merchant-controller-find-merchant-by-user-id"
+  }
+}
