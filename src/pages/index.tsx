@@ -28,7 +28,7 @@ export default function Home(): ReactNode {
           <Link className="button button--primary button--lg" to="/guide/intro">
             <Translate id="homepage.userGuideButton">Guide utilisateur</Translate>
           </Link>
-          <Link className="button button--secondary button--lg" to="/api/getting-started/authentication">
+          <Link className="button button--secondary button--lg" to="/api/getting-started/">
             <Translate id="homepage.apiGuideButton">Guide développeur</Translate>
           </Link>
         </div>
