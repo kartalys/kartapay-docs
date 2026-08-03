@@ -5,12 +5,14 @@ slug: /getting-started/
 
 # Introduction
 
-Bienvenue dans le guide développeur KartaPay. Voici les étapes pour intégrer l'API.
+Ce guide vous accompagne, étape par étape, dans l'intégration de l'API
+KartaPay : authentification, création d'un paiement, et réception des
+webhooks de confirmation.
 
 ## Prise en main
 
 - [Authentification](./authentication)
-- [Environnements et URLs de base](./environments)
+- [Environnements](./environments)
 
 ## Guides
 

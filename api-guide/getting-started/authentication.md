@@ -38,5 +38,9 @@ jeton lorsqu'il expire — il n'y a pas de jeton de rafraîchissement
 (`refresh_expires_in` vaut toujours `0`).
 
 Utilisez le `access_token` comme jeton `Bearer` dans l'en-tête
-`Authorization` de chaque requête à l'API KartaPay (voir [Environnements et
-URLs](./environments)).
+`Authorization` de chaque requête à l'API KartaPay.
+
+:::tip Étape suivante
+Consultez [Environnements](./environments) pour connaître
+les hôtes à utiliser en staging et en production.
+:::

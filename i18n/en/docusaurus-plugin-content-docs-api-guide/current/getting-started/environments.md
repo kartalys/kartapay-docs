@@ -2,13 +2,12 @@
 sidebar_position: 2
 ---
 
-# Environments & Base URLs
+# Environments
 
 | Purpose | Production | Staging |
 |---|---|---|
 | Dashboard | https://dashboard.kartapay.me | https://dashboard-staging.kartapay.me |
 | API | https://api.kartapay.me | https://api-staging.kartapay.me |
-| Checkout (submitUrl host) | https://checkout.kartapay.me | https://checkout-staging.kartapay.me |
 
 Auth is different: it uses a **single host** (`auth.kartapay.me`) with the
 environment as a path segment, not a separate staging subdomain:
@@ -27,5 +26,7 @@ Authorization: Bearer <access_token>
 Content-Type: application/json
 ```
 
-Continue to [Create a Payment](../guides/create-a-payment) to make your
+:::tip Next step
+Move on to [Create a Payment](../guides/create-a-payment) to make your
 first API call.
+:::

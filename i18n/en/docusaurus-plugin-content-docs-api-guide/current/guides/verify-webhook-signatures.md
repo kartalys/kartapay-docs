@@ -87,3 +87,8 @@ Compare your computed HMAC to the value in the `KartaPay-Signature`
 header. Use a constant-time comparison (e.g. Python's `hmac.compare_digest`
 or Node's `crypto.timingSafeEqual`) to avoid timing attacks. Only trust the
 payload if they match exactly.
+
+:::tip Next step
+See [Errors & Idempotency](../errors-and-idempotency) to handle request
+failures and retries cleanly.
+:::

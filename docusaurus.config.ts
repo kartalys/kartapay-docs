@@ -7,7 +7,27 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'KartaPay Docs',
   tagline: 'Integrate payments with KartaPay',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon-32x32.png',
+
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'icon',
+        type: 'image/png',
+        sizes: '16x16',
+        href: '/img/favicon-16x16.png',
+      },
+    },
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'apple-touch-icon',
+        sizes: '180x180',
+        href: '/img/apple-touch-icon.png',
+      },
+    },
+  ],
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -100,7 +120,7 @@ const config: Config = {
       title: 'KartaPay Docs',
       logo: {
         alt: 'KartaPay Logo',
-        src: 'img/logo.svg',
+        src: 'img/logo.png',
       },
       items: [
         {

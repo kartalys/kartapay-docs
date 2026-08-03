@@ -17,6 +17,24 @@
   "homepage.apiGuideButton": {
     "message": "Developer Guide"
   },
+  "homepage.card.userGuide.title": {
+    "message": "User Guide"
+  },
+  "homepage.card.userGuide.description": {
+    "message": "Create a merchant account, connect a payment provider, and set up your dashboard."
+  },
+  "homepage.card.apiGuide.title": {
+    "message": "Developer Guide"
+  },
+  "homepage.card.apiGuide.description": {
+    "message": "Authentication, creating payments, webhooks, and signature verification."
+  },
+  "homepage.card.apiReference.title": {
+    "message": "API Reference"
+  },
+  "homepage.card.apiReference.description": {
+    "message": "Explore every endpoint, its parameters, and its responses."
+  },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",
     "description": "The title of the fallback page when the page crashed"

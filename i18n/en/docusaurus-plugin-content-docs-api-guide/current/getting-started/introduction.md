@@ -5,12 +5,13 @@ slug: /getting-started/
 
 # Introduction
 
-Welcome to the KartaPay developer guide. Here are the steps to integrate the API.
+This guide walks you through integrating the KartaPay API step by step:
+authentication, creating a payment, and receiving confirmation webhooks.
 
 ## Getting Started
 
 - [Authentication](./authentication)
-- [Environments and base URLs](./environments)
+- [Environments](./environments)
 
 ## Guides
 

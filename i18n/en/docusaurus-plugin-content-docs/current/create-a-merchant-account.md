@@ -4,14 +4,23 @@ sidebar_position: 2
 
 # Create a Merchant Account
 
-Begin by creating a merchant account in KartaPay. Use the link for your
-environment:
+Your merchant account is your business account in KartaPay — it groups
+your payment providers, API keys, and webhooks. Create one from the
+dashboard, using the link for your environment:
 
 | Environment | URL |
 |---|---|
 | Production | https://dashboard.kartapay.me |
 | Staging | https://dashboard-staging.kartapay.me |
 
-Once your account is created and you're logged in, continue to [Connect a
-Payment Provider](./connect-a-payment-provider) to link the payment
-providers your customers will use.
+:::tip
+Start with the **staging** dashboard to test your integration without
+handling real payments. You'll create a separate production account
+before going live — see the [going live checklist](./going-live-checklist).
+:::
+
+:::tip Next step
+Once your account is created and you're logged in, [connect a payment
+provider](./connect-a-payment-provider) to link the providers your
+customers will use.
+:::

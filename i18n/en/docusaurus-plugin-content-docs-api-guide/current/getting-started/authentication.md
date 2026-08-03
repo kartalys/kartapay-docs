@@ -5,9 +5,9 @@ sidebar_position: 1
 # Authentication
 
 KartaPay uses OAuth2 `client_credentials` (OIDC) for API authentication.
-Create a JWT key in the **Access** section of your [KartaPay
-dashboard](/guide/dashboard-overview) to get a **Client ID** and **Client
-Secret**.
+Create a key on the **API Keys** page of the **Developer** section of your
+[KartaPay dashboard](/guide/dashboard-overview) to get a **Client ID** and
+**Client Secret**.
 
 ## Request a token
 
@@ -37,5 +37,9 @@ token when it expires — there is no refresh token (`refresh_expires_in`
 is always `0`).
 
 Use the `access_token` as a `Bearer` token in the `Authorization` header
-of every KartaPay API request (see [Environments &
-URLs](./environments)).
+of every KartaPay API request.
+
+:::tip Next step
+See [Environments](./environments) for the hosts to use in
+staging and production.
+:::

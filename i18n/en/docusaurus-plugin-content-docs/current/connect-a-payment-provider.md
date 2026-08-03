@@ -4,12 +4,19 @@ sidebar_position: 3
 
 # Connect a Payment Provider
 
-Sign up for a Holo or MVola account directly through their respective
-provider. Then, add your account details (e.g. phone number) in the
-**Modules** section of your KartaPay dashboard.
+A payment provider (Holo, MVola, or another) is what your customers
+actually use to settle a payment. Connect one so it appears as an option
+on the KartaPay checkout page.
 
-Once a provider is connected, it becomes available as a payment option on
-the KartaPay checkout page shown to your customers.
+1. Sign up for a Holo or MVola account directly through the provider.
+2. In the **Modules** section of your KartaPay dashboard, add that
+   account's details (e.g. phone number).
 
-Continue to [Dashboard Overview](./dashboard-overview) to generate API
+Once connected, the provider is immediately available as a payment option
+on the KartaPay checkout page shown to your customers — no additional API
+configuration is needed.
+
+:::tip Next step
+Move on to the [dashboard overview](./dashboard-overview) to generate API
 credentials and configure webhooks.
+:::

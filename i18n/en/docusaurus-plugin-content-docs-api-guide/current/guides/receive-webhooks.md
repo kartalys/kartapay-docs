@@ -20,7 +20,7 @@ Signatures](./verify-webhook-signatures).
 
 ## Configure a webhook
 
-In the **Access** section of your [KartaPay
+On the **Webhooks** page of the **Developer** section of your [KartaPay
 dashboard](/guide/dashboard-overview), add one or more webhook URLs. You
 can register multiple webhooks to receive updates on payment status
 changes.
@@ -53,5 +53,9 @@ KartaPay-Signature: 022dec5b0a7ad7135dfe3a14b3dd52f3961e3f1341628fded401d178ac41
 }
 ```
 
-Always verify the `KartaPay-Signature` header before trusting the payload
-— see [Verify Webhook Signatures](./verify-webhook-signatures).
+Always verify the `KartaPay-Signature` header before trusting the payload.
+
+:::tip Next step
+Implement [webhook signature verification](./verify-webhook-signatures)
+before processing a single event in production.
+:::

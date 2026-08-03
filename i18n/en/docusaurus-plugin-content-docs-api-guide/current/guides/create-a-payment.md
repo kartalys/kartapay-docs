@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Create a Payment
 
+A payment is the central object in the KartaPay API: you create one for
+every order, then redirect your customer to the checkout URL returned in
+the response.
+
 ## Requirements
 
 - A public HTTP GET endpoint to receive **successful** callbacks.
@@ -17,21 +21,6 @@ endpoints. You are responsible for securing them.
 :::
 
 ## Flow
-
-```mermaid
-sequenceDiagram
-    actor Customer
-    participant UserAgent
-    participant Merchant
-    participant KartaPay
-
-    Customer->>UserAgent: Select KartaPay for payment
-    UserAgent->>Merchant: Request payment
-    Merchant->>KartaPay: Request payment (success url, cancel url)
-    KartaPay-->>Merchant: created
-    Merchant-->>UserAgent: redirect (submit url)
-    UserAgent-->>Customer: display KartaPay submission page
-```
 
 1. Obtain an access token (see [Authentication](../getting-started/authentication)).
 2. `POST` a payment request to `/v1/payments`.
@@ -86,5 +75,7 @@ curl --request POST \
 Redirect the customer to `data.billing.submitUrl` to complete the payment
 with their chosen provider (e.g. Holo, MVola).
 
-Continue to [Handle Cancel &
-Approve](./handle-cancel-and-approve) to see what happens next.
+:::tip Next step
+See [Handle Cancel & Approve](./handle-cancel-and-approve) to find out what
+happens once the customer is on the checkout page.
+:::

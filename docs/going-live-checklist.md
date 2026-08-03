@@ -4,15 +4,15 @@ sidebar_position: 5
 
 # Checklist de mise en production
 
-Avant de basculer votre intégration du staging vers la production,
-vérifiez que :
+Utilisez cette checklist juste avant de basculer votre intégration du
+staging vers la production. Vérifiez que :
 
 - [ ] Vous utilisez partout les URLs de base de **production**
       (`api.kartapay.me`, `dashboard.kartapay.me`), et non celles de
       staging. Pour l'authentification, l'hôte est toujours
       `auth.kartapay.me` — assurez-vous que le **chemin** de l'URL est bien
-      `/production/token`, et non `/staging/token` (voir [Environnements et
-      URLs de base](/api/getting-started/environments)).
+      `/production/token`, et non `/staging/token` (voir
+      [Environnements](/api/getting-started/environments)).
 - [ ] Vos points de terminaison `successUrl` et `cancelUrl` sont
       accessibles publiquement en HTTPS.
 - [ ] Votre point de terminaison webhook est accessible publiquement en
@@ -29,6 +29,8 @@ vérifiez que :
       création du paiement → approbation sur la page de paiement →
       redirection vers `successUrl` → réception du webhook.
 
+:::tip Étape suivante
 Une fois ces points confirmés, générez des identifiants de production
 depuis la page **Clés d'API** de la [section
 Développeur](./dashboard-overview) du tableau de bord de production.
+:::

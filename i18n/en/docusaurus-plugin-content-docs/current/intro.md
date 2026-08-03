@@ -31,6 +31,8 @@ integrating each provider directly.
 | `successUrl` / `cancelUrl` | URLs on your own site that KartaPay redirects the customer to after approval/cancellation |
 | Webhook | An HTTP POST KartaPay sends to your server when a payment's status changes |
 
-Continue to [Create a Merchant Account](./create-a-merchant-account) to get
-started, or jump straight to the [API Integration
-Guide](/api/getting-started/authentication) if you already have an account.
+:::tip Next step
+[Create a merchant account](./create-a-merchant-account) to get started, or
+jump straight to the [developer guide](/api/getting-started/authentication)
+if you already have an account.
+:::
