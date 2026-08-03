@@ -156,7 +156,7 @@ const config: Config = {
           items: [
             {
               label: 'Introduction',
-              to: '/guide/intro',
+              to: '/guide/',
             },
           ],
         },

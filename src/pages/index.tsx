@@ -27,12 +27,12 @@ function HomepageHero() {
           </Translate>
         </p>
         <div className={styles.buttons}>
-          <Link className="button button--primary button--lg" to="/guide/intro">
+          <Link className="button button--primary button--lg" to="/guide/">
             <Translate id="homepage.userGuideButton">Guide utilisateur</Translate>
           </Link>
           <Link
             className="button button--secondary button--lg"
-            to="/api/getting-started/">
+            to="/api/">
             <Translate id="homepage.apiGuideButton">Guide développeur</Translate>
           </Link>
         </div>
@@ -56,7 +56,7 @@ const quickLinks: QuickLink[] = [
     descriptionId: 'homepage.card.userGuide.description',
     descriptionDefault:
       "Créez un compte marchand, connectez un fournisseur de paiement et configurez votre tableau de bord.",
-    to: '/guide/intro',
+    to: '/guide/',
   },
   {
     titleId: 'homepage.card.apiGuide.title',
@@ -64,7 +64,7 @@ const quickLinks: QuickLink[] = [
     descriptionId: 'homepage.card.apiGuide.description',
     descriptionDefault:
       "Authentification, création de paiements, webhooks et vérification de signature.",
-    to: '/api/getting-started/',
+    to: '/api/',
   },
   {
     titleId: 'homepage.card.apiReference.title',
