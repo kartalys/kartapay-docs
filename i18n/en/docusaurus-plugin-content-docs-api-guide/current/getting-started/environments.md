@@ -23,7 +23,6 @@ All requests should include:
 
 ```
 Accept: application/json
-Accept-Language: fr-FR   # or another supported locale, optional
 Authorization: Bearer <access_token>
 Content-Type: application/json
 ```

@@ -9,46 +9,12 @@ vers la page de paiement, l'un des deux cas suivants se produit.
 
 ## Annulation
 
-```mermaid
-sequenceDiagram
-    actor Customer
-    participant UserAgent
-    participant Merchant
-    participant KartaPay
-
-    Customer->>UserAgent: Cancel payment
-    UserAgent->>KartaPay: Cancel payment
-    KartaPay-->>UserAgent: redirect (cancel url)
-    UserAgent-->>Customer: display Merchant cancel page
-```
-
-Lorsque le client clique sur **Annuler**, il est redirigé vers le
+Lorsque le client clique sur **Annuler** depuis la page KartaPay, il est redirigé vers le
 `cancelUrl` que vous avez fourni lors de la création du paiement.
 
 ## Approbation
 
-```mermaid
-sequenceDiagram
-    actor Customer
-    participant UserAgent
-    participant Merchant
-    participant KartaPay
-    participant Gateway
-
-    Customer->>UserAgent: Select gateway
-    UserAgent->>KartaPay: Submit payment (gateway)
-    KartaPay->>Gateway: Create payment
-    Gateway-->>KartaPay: created
-    KartaPay-->>UserAgent: redirect (approve url)
-    UserAgent-->>Customer: display Gateway approve page
-    Customer->>UserAgent: Approve payment
-    UserAgent->>Gateway: Approve payment
-    Gateway-->>KartaPay: redirect (success url)
-    KartaPay-->>UserAgent: display Merchant success page
-```
-
-Une fois que le client approuve le paiement sur la page propre au
-fournisseur (Gateway), il est redirigé vers le `successUrl` que vous avez
+Une fois que le client reçoit la demande de confirmation sur son téléphone et approuve le paiement, il est redirigé vers le `successUrl` que vous avez
 fourni lors de la création du paiement.
 
 :::info

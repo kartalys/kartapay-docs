@@ -5,9 +5,10 @@ sidebar_position: 1
 # Authentification
 
 KartaPay utilise OAuth2 `client_credentials` (OIDC) pour l'authentification
-à l'API. Créez une clé JWT dans la section **Access** de votre [tableau de
-bord KartaPay](/guide/dashboard-overview) pour obtenir un **Client ID** et
-un **Client Secret**.
+à l'API. Créez une clé dans la page **Clés d'API** de la section
+**Développeur** de votre [tableau de bord
+KartaPay](/guide/dashboard-overview) pour obtenir un **Client ID** et un
+**Client Secret**.
 
 ## Demander un jeton
 

@@ -6,9 +6,8 @@ sidebar_position: 2
 
 | Usage | Production | Staging |
 |---|---|---|
-| Dashboard | https://dashboard.kartapay.me | https://dashboard-staging.kartapay.me |
 | API | https://api.kartapay.me | https://api-staging.kartapay.me |
-| Checkout (hôte de submitUrl) | https://checkout.kartapay.me | https://checkout-staging.kartapay.me |
+| Dashboard | https://dashboard.kartapay.me | https://dashboard-staging.kartapay.me |
 
 L'authentification fonctionne différemment : elle utilise un **hôte
 unique** (`auth.kartapay.me`) avec l'environnement en tant que segment de
@@ -25,7 +24,6 @@ Toutes les requêtes doivent inclure :
 
 ```
 Accept: application/json
-Accept-Language: fr-FR   # ou une autre locale prise en charge, optionnel
 Authorization: Bearer <access_token>
 Content-Type: application/json
 ```

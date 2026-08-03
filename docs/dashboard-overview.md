@@ -4,17 +4,17 @@ sidebar_position: 4
 
 # Aperçu du tableau de bord
 
-## Section Access
+## Section Développeur
 
-Une fois connecté, rendez-vous dans la section **Access** du tableau de
-bord KartaPay pour :
+Une fois connecté, rendez-vous dans la section **Développeur** du tableau
+de bord KartaPay, qui comporte deux pages :
 
-- Créer une clé JWT, qui vous fournit un **Client ID** et un **Client
-  Secret** utilisés pour vous authentifier auprès de l'API KartaPay (voir
-  [Authentification](/api/getting-started/authentication)).
-- Ajouter un ou plusieurs **webhooks** pour recevoir les mises à jour sur
-  les changements de statut des paiements (voir [Recevoir des
-  webhooks](/api/guides/receive-webhooks)).
+- **Clés d'API** : créez une clé, qui vous fournit un **Client ID** et un
+  **Client Secret** utilisés pour vous authentifier auprès de l'API
+  KartaPay (voir [Authentification](/api/getting-started/authentication)).
+- **Webhooks** : ajoutez un ou plusieurs **webhooks** pour recevoir les
+  mises à jour sur les changements de statut des paiements (voir [Recevoir
+  des webhooks](/api/guides/receive-webhooks)).
 
 Chaque webhook est sécurisé par une signature afin que vous puissiez
 vérifier que les événements proviennent bien de KartaPay — voir [Vérifier

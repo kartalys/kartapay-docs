@@ -31,7 +31,7 @@ Exemple de chaîne de message :
 67928bcc4c9deaf5696a0942,f66d217e-22be-4e8c-a461-bcf9a355190a,de627e0d87fd2bdcdd7bf72b2c436379,1475,KMF,2025-01-23T18:34:58.846Z,completed
 ```
 
-:::warning Seuls ces 7 champs sont signés
+:::warning[Seuls ces 7 champs sont signés]
 La signature ne couvre **que** `id`, `merchantId`, `clientId`, `value`,
 `currency`, `submittedAt` et `status`. Les autres champs présents dans le
 contenu du webhook — `topic`, `timestamp`, `type`, `captured`,

@@ -31,7 +31,7 @@ Example message string:
 67928bcc4c9deaf5696a0942,f66d217e-22be-4e8c-a461-bcf9a355190a,de627e0d87fd2bdcdd7bf72b2c436379,1475,KMF,2025-01-23T18:34:58.846Z,completed
 ```
 
-:::warning Only these 7 fields are signed
+:::warning[Only these 7 fields are signed]
 The signature covers **only** `id`, `merchantId`, `clientId`, `value`,
 `currency`, `submittedAt`, and `status`. Other fields present in the
 webhook body — `topic`, `timestamp`, `type`, `captured`, `providerId`,

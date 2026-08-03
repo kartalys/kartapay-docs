@@ -30,5 +30,5 @@ vérifiez que :
       redirection vers `successUrl` → réception du webhook.
 
 Une fois ces points confirmés, générez des identifiants de production
-depuis la [section Access](./dashboard-overview) du tableau de bord de
-production.
+depuis la page **Clés d'API** de la [section
+Développeur](./dashboard-overview) du tableau de bord de production.

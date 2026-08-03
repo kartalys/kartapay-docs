@@ -21,21 +21,6 @@ sécurisation.
 
 ## Déroulement
 
-```mermaid
-sequenceDiagram
-    actor Customer
-    participant UserAgent
-    participant Merchant
-    participant KartaPay
-
-    Customer->>UserAgent: Select KartaPay for payment
-    UserAgent->>Merchant: Request payment
-    Merchant->>KartaPay: Request payment (success url, cancel url)
-    KartaPay-->>Merchant: created
-    Merchant-->>UserAgent: redirect (submit url)
-    UserAgent-->>Customer: display KartaPay submission page
-```
-
 1. Obtenez un jeton d'accès (voir
    [Authentification](../getting-started/authentication)).
 2. Envoyez une requête `POST` de paiement à `/v1/payments`.
@@ -47,7 +32,6 @@ sequenceDiagram
 curl --request POST \
   --url https://api-staging.kartapay.me/v1/payments \
   --header 'Accept: application/json' \
-  --header 'Accept-Language: fr-FR' \
   --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAi...' \
   --header 'Content-Type: application/json' \
   --data '{
