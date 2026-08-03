@@ -9,7 +9,7 @@ export default function Home(): ReactNode {
     <Layout
       title={translate({
         id: 'homepage.title',
-        message: 'KartaPay Developers',
+        message: 'KartaPay Docs',
       })}
       description={translate({
         id: 'homepage.description',
@@ -17,7 +17,7 @@ export default function Home(): ReactNode {
       })}>
       <main style={{padding: '4rem 2rem', maxWidth: 960, margin: '0 auto'}}>
         <Heading as="h1">
-          <Translate id="homepage.heading">KartaPay Developers</Translate>
+          <Translate id="homepage.heading">KartaPay Docs</Translate>
         </Heading>
         <p>
           <Translate id="homepage.tagline">
