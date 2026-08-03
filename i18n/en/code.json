@@ -15,7 +15,7 @@
     "message": "User Guide"
   },
   "homepage.apiGuideButton": {
-    "message": "API Guide"
+    "message": "Developer Guide"
   },
   "theme.ErrorPageContent.title": {
     "message": "This page crashed.",

@@ -115,7 +115,7 @@ const config: Config = {
           docsPluginId: 'api-guide',
           sidebarId: 'apiGuideSidebar',
           position: 'left',
-          label: 'Guide API',
+          label: 'Guide développeur',
         },
         {
           type: 'localeDropdown',
