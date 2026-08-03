@@ -22,7 +22,21 @@ async function main() {
   // self-contained (non-split) OpenAPI 3.0.0 document as JSON at this path —
   // confirmed via the GitHub API, not the YAML path originally assumed.
   const specText = await fetchText(`${REPO_RAW_BASE}/specs/api-spec.json`);
-  await writeFile(path.join(OUT_DIR, 'openapi.json'), specText, 'utf8');
+  const spec = JSON.parse(specText);
+
+  // The upstream spec ships with an empty `servers` array, which leaves the
+  // generated API Reference "Try It" panel with no host to send requests to.
+  // Inject the real KartaPay hosts so Try It works out of the box.
+  spec.servers = [
+    {url: 'https://api.kartapay.me', description: 'Production'},
+    {url: 'https://api-staging.kartapay.me', description: 'Staging'},
+  ];
+
+  await writeFile(
+    path.join(OUT_DIR, 'openapi.json'),
+    JSON.stringify(spec, null, 2) + '\n',
+    'utf8',
+  );
 
   console.log(`Fetched openapi.json into ${OUT_DIR}`);
 }

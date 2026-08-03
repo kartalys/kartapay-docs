@@ -71,6 +71,7 @@ const config: Config = {
         routeBasePath: 'api',
         sidebarPath: './sidebarsApiGuide.ts',
         docItemComponent: '@theme/ApiItem',
+        editUrl: 'https://github.com/kartalys/kartapay-docs/tree/main/',
       },
     ],
     [
