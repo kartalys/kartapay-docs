@@ -1,12 +1,12 @@
 {
   "homepage.title": {
-    "message": "KartaPay Developers"
+    "message": "KartaPay Docs"
   },
   "homepage.description": {
     "message": "Integrate payments with KartaPay"
   },
   "homepage.heading": {
-    "message": "KartaPay Developers"
+    "message": "KartaPay Docs"
   },
   "homepage.tagline": {
     "message": "Everything you need to accept payments with KartaPay."
