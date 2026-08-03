@@ -39,7 +39,7 @@ const config: Config = {
   markdown: {
     mermaid: true,
   },
-  themes: ['@docusaurus/theme-mermaid'],
+  themes: ['@docusaurus/theme-mermaid', 'docusaurus-theme-openapi-docs'],
 
   presets: [
     [
@@ -70,6 +70,23 @@ const config: Config = {
         path: 'api-guide',
         routeBasePath: 'api',
         sidebarPath: './sidebarsApiGuide.ts',
+        docItemComponent: '@theme/ApiItem',
+      },
+    ],
+    [
+      'docusaurus-plugin-openapi-docs',
+      {
+        id: 'api-reference',
+        docsPluginId: 'api-guide',
+        config: {
+          payments: {
+            specPath: 'openapi/openapi.json',
+            outputDir: 'api-guide/reference',
+            sidebarOptions: {
+              groupPathsBy: 'tag',
+            },
+          },
+        },
       },
     ],
   ],

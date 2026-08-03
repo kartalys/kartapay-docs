@@ -1,4 +1,6 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
+// eslint-disable-next-line @typescript-eslint/no-var-requires
+const apiReferenceSidebar = require('./api-guide/reference/sidebar.ts');
 
 const sidebars: SidebarsConfig = {
   apiGuideSidebar: [
@@ -21,6 +23,12 @@ const sidebars: SidebarsConfig = {
       ],
     },
     'errors-and-idempotency',
+    {
+      type: 'category',
+      label: 'API Reference',
+      link: {type: 'generated-index', title: 'API Reference'},
+      items: apiReferenceSidebar,
+    },
   ],
 };
 

@@ -21,3 +21,6 @@ yarn-error.log*
 
 # Fetched OpenAPI spec
 openapi/
+
+# Generated API Reference docs
+api-guide/reference/
