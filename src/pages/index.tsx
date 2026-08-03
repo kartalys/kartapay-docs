@@ -16,7 +16,7 @@ export default function Home(): ReactNode {
             User Guide
           </Link>
           <Link className="button button--secondary button--lg" to="/api/getting-started/authentication">
-            API Integration Guide
+            API Guide
           </Link>
         </div>
       </main>
