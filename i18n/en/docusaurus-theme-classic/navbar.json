@@ -11,9 +11,9 @@
     "message": "User Guide",
     "description": "Navbar item with label Guide utilisateur"
   },
-  "item.label.Guide API": {
-    "message": "API Guide",
-    "description": "Navbar item with label Guide API"
+  "item.label.Guide développeur": {
+    "message": "Developer Guide",
+    "description": "Navbar item with label Guide développeur"
   },
   "item.label.GitHub": {
     "message": "GitHub",

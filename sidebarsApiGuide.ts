@@ -8,6 +8,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Prise en main',
       items: [
+        'getting-started/introduction',
         'getting-started/authentication',
         'getting-started/environments',
       ],
