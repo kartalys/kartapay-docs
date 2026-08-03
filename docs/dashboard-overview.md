@@ -4,6 +4,10 @@ sidebar_position: 4
 
 # Aperçu du tableau de bord
 
+Deux sections du tableau de bord sont indispensables à l'intégration :
+**Développeur**, pour vos identifiants API et vos webhooks, et **Modules**,
+pour vos fournisseurs de paiement.
+
 ## Section Développeur
 
 Une fois connecté, rendez-vous dans la section **Développeur** du tableau
@@ -26,5 +30,7 @@ Utilisée pour connecter des fournisseurs de paiement (Holo, MVola) à votre
 compte marchand — voir [Connecter un fournisseur de
 paiement](./connect-a-payment-provider).
 
-Continuez vers la [Checklist de mise en production](./going-live-checklist)
+:::tip Étape suivante
+Passez en revue la [checklist de mise en production](./going-live-checklist)
 avant de basculer votre intégration en production.
+:::

@@ -9,43 +9,10 @@ to the checkout page, one of two things happens.
 
 ## Cancel
 
-```mermaid
-sequenceDiagram
-    actor Customer
-    participant UserAgent
-    participant Merchant
-    participant KartaPay
-
-    Customer->>UserAgent: Cancel payment
-    UserAgent->>KartaPay: Cancel payment
-    KartaPay-->>UserAgent: redirect (cancel url)
-    UserAgent-->>Customer: display Merchant cancel page
-```
-
 When the customer clicks **Cancel**, they are redirected to the
 `cancelUrl` you provided when creating the payment.
 
 ## Approve
-
-```mermaid
-sequenceDiagram
-    actor Customer
-    participant UserAgent
-    participant Merchant
-    participant KartaPay
-    participant Gateway
-
-    Customer->>UserAgent: Select gateway
-    UserAgent->>KartaPay: Submit payment (gateway)
-    KartaPay->>Gateway: Create payment
-    Gateway-->>KartaPay: created
-    KartaPay-->>UserAgent: redirect (approve url)
-    UserAgent-->>Customer: display Gateway approve page
-    Customer->>UserAgent: Approve payment
-    UserAgent->>Gateway: Approve payment
-    Gateway-->>KartaPay: redirect (success url)
-    KartaPay-->>UserAgent: display Merchant success page
-```
 
 After the customer approves the payment on the provider's (Gateway's) own
 page, they are redirected to the `successUrl` you provided when creating
@@ -57,5 +24,7 @@ A redirect to `successUrl` means the customer completed the approval flow
 the [webhook](./receive-webhooks) before fulfilling an order.
 :::
 
-Continue to [Receive Webhooks](./receive-webhooks) to get the
-authoritative payment status.
+:::tip Next step
+Move on to [Receive Webhooks](./receive-webhooks) to get the authoritative
+payment status.
+:::

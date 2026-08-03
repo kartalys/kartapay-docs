@@ -4,13 +4,14 @@ sidebar_position: 5
 
 # Going Live Checklist
 
-Before switching your integration from staging to production, confirm:
+Use this checklist right before switching your integration from staging to
+production. Confirm:
 
 - [ ] You are using the **production** base URLs (`api.kartapay.me`,
       `dashboard.kartapay.me`) everywhere, not staging. For auth, the host
       is always `auth.kartapay.me` — make sure the URL **path** is
       `/production/token`, not `/staging/token` (see
-      [Environments & Base URLs](/api/getting-started/environments)).
+      [Environments](/api/getting-started/environments)).
 - [ ] Your `successUrl` and `cancelUrl` endpoints are publicly reachable
       over HTTPS.
 - [ ] Your webhook endpoint is publicly reachable over HTTPS and accepts
@@ -27,5 +28,8 @@ Before switching your integration from staging to production, confirm:
       payment → approve on checkout → redirect to `successUrl` → receive
       webhook.
 
-Once confirmed, generate production credentials from the [Access
-section](./dashboard-overview) of the production dashboard.
+:::tip Next step
+Once confirmed, generate production credentials from the **API Keys**
+page of the [Developer section](./dashboard-overview) of the production
+dashboard.
+:::

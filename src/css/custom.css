@@ -4,27 +4,52 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/* KartaPay brand theme, sampled from the KartaPay logo and product UI. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #0d71bd;
+  --ifm-color-primary-dark: #0b60a0;
+  --ifm-color-primary-darker: #0a5792;
+  --ifm-color-primary-darkest: #084371;
+  --ifm-color-primary-light: #0f82da;
+  --ifm-color-primary-lighter: #108be8;
+  --ifm-color-primary-lightest: #35a0f1;
+
+  --kartapay-navy: #1a1a2e;
+  --kartapay-tint-100: #e7f7ff;
+  --kartapay-tint-200: #d3eafc;
+
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-heading-color: var(--kartapay-navy);
+  --docusaurus-highlighted-code-line-bg: rgba(13, 113, 189, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* For readability concerns, use a brighter, higher-contrast blue in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #3ea6ef;
+  --ifm-color-primary-dark: #2299ed;
+  --ifm-color-primary-darker: #1492eb;
+  --ifm-color-primary-darkest: #117ecb;
+  --ifm-color-primary-light: #5ab3f1;
+  --ifm-color-primary-lighter: #68baf3;
+  --ifm-color-primary-lightest: #93cdf6;
+
+  --ifm-heading-color: #f4f8fc;
+  --docusaurus-highlighted-code-line-bg: rgba(62, 166, 239, 0.15);
+}
+
+/* Subtle brand tint behind info admonitions, in the style of Stripe's docs callouts. */
+:root .theme-admonition-info,
+:root .theme-admonition-note {
+  --ifm-color-info-contrast-background: var(--kartapay-tint-100);
+  --ifm-color-info-contrast-foreground: var(--kartapay-navy);
+}
+
+[data-theme='dark'] .theme-admonition-info,
+[data-theme='dark'] .theme-admonition-note {
+  --ifm-color-info-contrast-background: #0f2438;
+  --ifm-color-info-contrast-foreground: #e7f7ff;
+}
+
+.navbar__logo img {
+  height: 1.85rem;
 }

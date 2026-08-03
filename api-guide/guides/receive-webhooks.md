@@ -55,5 +55,10 @@ KartaPay-Signature: 022dec5b0a7ad7135dfe3a14b3dd52f3961e3f1341628fded401d178ac41
 ```
 
 Vérifiez toujours l'en-tête `KartaPay-Signature` avant de faire confiance
-au contenu — voir [Vérifier la signature des
-webhooks](./verify-webhook-signatures).
+au contenu.
+
+:::tip Étape suivante
+Implémentez la [vérification de la signature des
+webhooks](./verify-webhook-signatures) avant de traiter un seul événement
+en production.
+:::

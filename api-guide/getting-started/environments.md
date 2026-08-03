@@ -2,12 +2,12 @@
 sidebar_position: 2
 ---
 
-# Environnements et URLs de base
+# Environnements
 
 | Usage | Production | Staging |
 |---|---|---|
-| API | https://api.kartapay.me | https://api-staging.kartapay.me |
 | Dashboard | https://dashboard.kartapay.me | https://dashboard-staging.kartapay.me |
+| API | https://api.kartapay.me | https://api-staging.kartapay.me |
 
 L'authentification fonctionne différemment : elle utilise un **hôte
 unique** (`auth.kartapay.me`) avec l'environnement en tant que segment de
@@ -28,5 +28,7 @@ Authorization: Bearer <access_token>
 Content-Type: application/json
 ```
 
-Continuez vers [Créer un paiement](../guides/create-a-payment) pour
-effectuer votre premier appel API.
+:::tip Étape suivante
+Passez à [Créer un paiement](../guides/create-a-payment) pour effectuer
+votre premier appel API.
+:::

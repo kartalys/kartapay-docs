@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Créer un paiement
 
+Un paiement est l'objet central de l'API KartaPay : vous en créez un pour
+chaque commande, puis redirigez votre client vers l'URL de paiement
+renvoyée dans la réponse.
+
 ## Prérequis
 
 - Un point de terminaison HTTP GET public pour recevoir les callbacks de
@@ -75,5 +79,7 @@ curl --request POST \
 Redirigez le client vers `data.billing.submitUrl` pour finaliser le
 paiement avec le fournisseur de son choix (par ex. Holo, MVola).
 
-Continuez vers [Gérer l'annulation et
-l'approbation](./handle-cancel-and-approve) pour voir la suite.
+:::tip Étape suivante
+Découvrez [Gérer l'annulation et l'approbation](./handle-cancel-and-approve)
+pour savoir ce qui se passe une fois le client sur la page de paiement.
+:::
