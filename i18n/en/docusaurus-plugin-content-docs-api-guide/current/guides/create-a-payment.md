@@ -43,7 +43,6 @@ sequenceDiagram
 curl --request POST \
   --url https://api-staging.kartapay.me/v1/payments \
   --header 'Accept: application/json' \
-  --header 'Accept-Language: fr-FR' \
   --header 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAi...' \
   --header 'Content-Type: application/json' \
   --data '{

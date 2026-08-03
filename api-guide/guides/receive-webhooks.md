@@ -21,10 +21,10 @@ public du marchand. Vous êtes responsable de sa sécurisation — voir
 
 ## Configurer un webhook
 
-Dans la section **Access** de votre [tableau de bord
-KartaPay](/guide/dashboard-overview), ajoutez une ou plusieurs URLs de
-webhook. Vous pouvez enregistrer plusieurs webhooks pour recevoir les mises
-à jour de statut des paiements.
+Dans la page **Webhooks** de la section **Développeur** de votre [tableau
+de bord KartaPay](/guide/dashboard-overview), ajoutez une ou plusieurs URLs
+de webhook. Vous pouvez enregistrer plusieurs webhooks pour recevoir les
+mises à jour de statut des paiements.
 
 ## Contenu
 
