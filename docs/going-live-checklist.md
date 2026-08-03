@@ -1,0 +1,28 @@
+---
+sidebar_position: 5
+---
+
+# Going Live Checklist
+
+Before switching your integration from staging to production, confirm:
+
+- [ ] You are using the **production** base URLs (`api.kartapay.me`,
+      `auth.kartapay.me`, `dashboard.kartapay.me`) everywhere, not staging.
+- [ ] Your `successUrl` and `cancelUrl` endpoints are publicly reachable
+      over HTTPS.
+- [ ] Your webhook endpoint is publicly reachable over HTTPS and accepts
+      HTTP POST.
+- [ ] You have implemented [webhook signature
+      verification](/api/guides/verify-webhook-signatures) — KartaPay does
+      not add a security layer on your public endpoints, this is your
+      responsibility.
+- [ ] Your webhook secret is stored securely (e.g. a secrets manager), not
+      hard-coded.
+- [ ] You generate a unique `clientId` per payment so you can reconcile
+      KartaPay payments against your own orders.
+- [ ] You have tested the full flow at least once in staging: create
+      payment → approve on checkout → redirect to `successUrl` → receive
+      webhook.
+
+Once confirmed, generate production credentials from the [Access
+section](./dashboard-overview) of the production dashboard.
