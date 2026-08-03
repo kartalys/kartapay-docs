@@ -2,25 +2,29 @@
 sidebar_position: 4
 ---
 
-# Dashboard Overview
+# Aperçu du tableau de bord
 
-## Access section
+## Section Access
 
-Once logged in, go to the **Access** section of the KartaPay dashboard to:
+Une fois connecté, rendez-vous dans la section **Access** du tableau de
+bord KartaPay pour :
 
-- Create a JWT key, which gives you a **Client ID** and **Client Secret**
-  used to authenticate against the KartaPay API (see [Authentication](/api/getting-started/authentication)).
-- Add one or more **webhooks** to receive updates on payment status
-  changes (see [Receive Webhooks](/api/guides/receive-webhooks)).
+- Créer une clé JWT, qui vous fournit un **Client ID** et un **Client
+  Secret** utilisés pour vous authentifier auprès de l'API KartaPay (voir
+  [Authentification](/api/getting-started/authentication)).
+- Ajouter un ou plusieurs **webhooks** pour recevoir les mises à jour sur
+  les changements de statut des paiements (voir [Recevoir des
+  webhooks](/api/guides/receive-webhooks)).
 
-Each webhook is secured with a signature so you can verify that events
-genuinely came from KartaPay — see [Verify Webhook
-Signatures](/api/guides/verify-webhook-signatures).
+Chaque webhook est sécurisé par une signature afin que vous puissiez
+vérifier que les événements proviennent bien de KartaPay — voir [Vérifier
+la signature des webhooks](/api/guides/verify-webhook-signatures).
 
-## Modules section
+## Section Modules
 
-Used to connect payment providers (Holo, MVola) to your merchant account —
-see [Connect a Payment Provider](./connect-a-payment-provider).
+Utilisée pour connecter des fournisseurs de paiement (Holo, MVola) à votre
+compte marchand — voir [Connecter un fournisseur de
+paiement](./connect-a-payment-provider).
 
-Continue to the [Going Live Checklist](./going-live-checklist) before
-switching your integration to production.
+Continuez vers la [Checklist de mise en production](./going-live-checklist)
+avant de basculer votre intégration en production.

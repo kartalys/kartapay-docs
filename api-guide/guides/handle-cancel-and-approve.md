@@ -2,12 +2,12 @@
 sidebar_position: 2
 ---
 
-# Handle Cancel & Approve
+# Gérer l'annulation et l'approbation
 
-After you [create a payment](./create-a-payment) and redirect the customer
-to the checkout page, one of two things happens.
+Après avoir [créé un paiement](./create-a-payment) et redirigé le client
+vers la page de paiement, l'un des deux cas suivants se produit.
 
-## Cancel
+## Annulation
 
 ```mermaid
 sequenceDiagram
@@ -22,10 +22,10 @@ sequenceDiagram
     UserAgent-->>Customer: display Merchant cancel page
 ```
 
-When the customer clicks **Cancel**, they are redirected to the
-`cancelUrl` you provided when creating the payment.
+Lorsque le client clique sur **Annuler**, il est redirigé vers le
+`cancelUrl` que vous avez fourni lors de la création du paiement.
 
-## Approve
+## Approbation
 
 ```mermaid
 sequenceDiagram
@@ -47,15 +47,16 @@ sequenceDiagram
     KartaPay-->>UserAgent: display Merchant success page
 ```
 
-After the customer approves the payment on the provider's (Gateway's) own
-page, they are redirected to the `successUrl` you provided when creating
-the payment.
+Une fois que le client approuve le paiement sur la page propre au
+fournisseur (Gateway), il est redirigé vers le `successUrl` que vous avez
+fourni lors de la création du paiement.
 
 :::info
-A redirect to `successUrl` means the customer completed the approval flow
-— it is **not** proof the payment settled. Confirm the final status via
-the [webhook](./receive-webhooks) before fulfilling an order.
+Une redirection vers `successUrl` signifie que le client a terminé le
+parcours d'approbation — ce n'**est pas** une preuve que le paiement a été
+réglé. Confirmez le statut final via le [webhook](./receive-webhooks)
+avant de traiter la commande.
 :::
 
-Continue to [Receive Webhooks](./receive-webhooks) to get the
-authoritative payment status.
+Continuez vers [Recevoir des webhooks](./receive-webhooks) pour obtenir le
+statut de paiement faisant foi.

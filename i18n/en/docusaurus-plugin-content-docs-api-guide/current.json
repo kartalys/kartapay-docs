@@ -1,23 +1,23 @@
 {
   "version.label": {
-    "message": "Suivant",
+    "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.apiGuideSidebar.category.Getting Started": {
-    "message": "Prise en main",
-    "description": "The label for category 'Getting Started' in sidebar 'apiGuideSidebar'"
+  "sidebar.apiGuideSidebar.category.Prise en main": {
+    "message": "Getting Started",
+    "description": "The label for category 'Prise en main' in sidebar 'apiGuideSidebar'"
   },
   "sidebar.apiGuideSidebar.category.Guides": {
     "message": "Guides",
     "description": "The label for category 'Guides' in sidebar 'apiGuideSidebar'"
   },
-  "sidebar.apiGuideSidebar.category.API Reference": {
-    "message": "Référence API",
-    "description": "The label for category 'API Reference' in sidebar 'apiGuideSidebar'"
+  "sidebar.apiGuideSidebar.category.Référence API": {
+    "message": "API Reference",
+    "description": "The label for category 'Référence API' in sidebar 'apiGuideSidebar'"
   },
-  "sidebar.apiGuideSidebar.category.API Reference.link.generated-index.title": {
-    "message": "Référence API",
-    "description": "The generated-index page title for category 'API Reference' in sidebar 'apiGuideSidebar'"
+  "sidebar.apiGuideSidebar.category.Référence API.link.generated-index.title": {
+    "message": "API Reference",
+    "description": "The generated-index page title for category 'Référence API' in sidebar 'apiGuideSidebar'"
   },
   "sidebar.apiGuideSidebar.category.Payments": {
     "message": "Payments",

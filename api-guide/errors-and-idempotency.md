@@ -2,16 +2,17 @@
 sidebar_position: 5
 ---
 
-# Errors & Idempotency
+# Erreurs et idempotence
 
-## Error format
+## Format des erreurs
 
-The OpenAPI spec does not currently document a formal, machine-readable
-error body schema — each error response is defined with only a one-line
-`description` string (e.g. `"Bad Request"`, `"Unauthorized"`), not a
-response body schema. In practice the API returns error details as JSON,
-in a shape similar to [RFC 7807 Problem
-Details](https://www.rfc-editor.org/rfc/rfc7807), for example:
+La spécification OpenAPI ne documente actuellement aucun schéma formel et
+exploitable par machine pour le corps des erreurs — chaque réponse
+d'erreur est définie uniquement par une chaîne `description` d'une ligne
+(par ex. `"Bad Request"`, `"Unauthorized"`), sans schéma de corps de
+réponse. En pratique, l'API renvoie les détails d'erreur au format JSON,
+selon une forme proche de [RFC 7807 Problem
+Details](https://www.rfc-editor.org/rfc/rfc7807), par exemple :
 
 ```json
 {
@@ -22,26 +23,27 @@ Details](https://www.rfc-editor.org/rfc/rfc7807), for example:
 }
 ```
 
-Treat this as illustrative rather than guaranteed — the exact fields
-returned may vary, since the spec does not pin them down. At minimum,
-rely on the HTTP status code below; use the JSON body's contents (if
-present) for logging/debugging, not for control flow.
+Considérez ceci comme illustratif plutôt que garanti — les champs exacts
+renvoyés peuvent varier, car la spécification ne les fixe pas. Fiez-vous au
+minimum au code de statut HTTP ci-dessous ; utilisez le contenu du corps
+JSON (s'il est présent) pour la journalisation/le débogage, pas pour le
+contrôle de flux.
 
-Status codes documented in the OpenAPI spec that you should handle
-explicitly:
+Codes de statut documentés dans la spécification OpenAPI que vous devez
+gérer explicitement :
 
-| Status | Meaning |
+| Statut | Signification |
 |---|---|
-| 400 | Bad request — the request was malformed or failed validation |
-| 401 | Missing or expired access token — request a new one (see [Authentication](./getting-started/authentication)) |
-| 403 | Token valid but not authorized for this resource |
-| 404 | Resource not found |
-| 500 | Internal server error — retry later; contact support if it persists |
+| 400 | Requête invalide — la requête était mal formée ou a échoué à la validation |
+| 401 | Jeton d'accès manquant ou expiré — demandez-en un nouveau (voir [Authentification](./getting-started/authentication)) |
+| 403 | Jeton valide mais non autorisé pour cette ressource |
+| 404 | Ressource introuvable |
+| 500 | Erreur interne du serveur — réessayez plus tard ; contactez le support si le problème persiste |
 
-## Idempotency
+## Idempotence
 
-Use a unique `clientId` per payment (see [Create a
-Payment](./guides/create-a-payment)) so you can safely retry a request
-after a network error without risking a duplicate payment — check for an
-existing payment with that `clientId` before creating a new one if a
-request times out.
+Utilisez un `clientId` unique par paiement (voir [Créer un
+paiement](./guides/create-a-payment)) afin de pouvoir réessayer en toute
+sécurité une requête après une erreur réseau, sans risquer de créer un
+paiement en double — vérifiez l'existence d'un paiement avec ce `clientId`
+avant d'en créer un nouveau si une requête expire.

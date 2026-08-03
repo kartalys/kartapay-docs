@@ -6,7 +6,7 @@ const sidebars: SidebarsConfig = {
   apiGuideSidebar: [
     {
       type: 'category',
-      label: 'Getting Started',
+      label: 'Prise en main',
       items: [
         'getting-started/authentication',
         'getting-started/environments',
@@ -25,8 +25,8 @@ const sidebars: SidebarsConfig = {
     'errors-and-idempotency',
     {
       type: 'category',
-      label: 'API Reference',
-      link: {type: 'generated-index', title: 'API Reference'},
+      label: 'Référence API',
+      link: {type: 'generated-index', title: 'Référence API'},
       items: apiReferenceSidebar,
     },
   ],

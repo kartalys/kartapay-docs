@@ -4,33 +4,35 @@ sidebar_position: 1
 
 # Introduction
 
-KartaPay is a payment gateway that lets merchants accept payments from
-customers using local payment providers (Holo, MVola, and others) without
-integrating each provider directly.
+KartaPay est une passerelle de paiement qui permet aux marchands d'accepter
+des paiements de la part de leurs clients via des fournisseurs de paiement
+locaux (Holo, MVola, et d'autres) sans avoir à intégrer chaque fournisseur
+directement.
 
-## How a payment flows
+## Déroulement d'un paiement
 
-1. A customer selects KartaPay as a payment method in your app.
-2. Your backend creates a payment via the KartaPay API and receives a
+1. Un client sélectionne KartaPay comme moyen de paiement dans votre
+   application.
+2. Votre backend crée un paiement via l'API KartaPay et reçoit une
    `submitUrl`.
-3. You redirect the customer's browser to `submitUrl` — the KartaPay
-   checkout page.
-4. The customer picks a provider (e.g. MVola) and completes the payment on
-   the provider's own approval page.
-5. KartaPay redirects the customer back to your `successUrl` (or
-   `cancelUrl` if they cancel) and sends your backend a webhook once the
-   payment is confirmed.
+3. Vous redirigez le navigateur du client vers `submitUrl` — la page de
+   paiement KartaPay.
+4. Le client choisit un fournisseur (par ex. MVola) et effectue le paiement
+   sur la page d'approbation propre au fournisseur.
+5. KartaPay redirige le client vers votre `successUrl` (ou `cancelUrl` en
+   cas d'annulation) et envoie un webhook à votre backend une fois le
+   paiement confirmé.
 
-## Key terms
+## Termes clés
 
-| Term | Meaning |
+| Terme | Signification |
 |---|---|
-| Merchant | Your business account in KartaPay |
-| `clientId` | A reconciliation ID you generate to match a KartaPay payment to your own order/record |
-| `submitUrl` | The KartaPay checkout URL you redirect the customer to after creating a payment |
-| `successUrl` / `cancelUrl` | URLs on your own site that KartaPay redirects the customer to after approval/cancellation |
-| Webhook | An HTTP POST KartaPay sends to your server when a payment's status changes |
+| Marchand | Votre compte professionnel dans KartaPay |
+| `clientId` | Un identifiant de rapprochement que vous générez pour faire correspondre un paiement KartaPay à votre propre commande/enregistrement |
+| `submitUrl` | L'URL de paiement KartaPay vers laquelle vous redirigez le client après la création d'un paiement |
+| `successUrl` / `cancelUrl` | URLs sur votre propre site vers lesquelles KartaPay redirige le client après approbation/annulation |
+| Webhook | Une requête HTTP POST que KartaPay envoie à votre serveur lorsque le statut d'un paiement change |
 
-Continue to [Create a Merchant Account](./create-a-merchant-account) to get
-started, or jump straight to the [API Integration
-Guide](/api/getting-started/authentication) if you already have an account.
+Continuez vers [Créer un compte marchand](./create-a-merchant-account) pour
+commencer, ou passez directement au [Guide
+API](/api/getting-started/authentication) si vous avez déjà un compte.

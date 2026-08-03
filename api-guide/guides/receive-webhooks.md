@@ -2,30 +2,31 @@
 sidebar_position: 3
 ---
 
-# Receive Webhooks
+# Recevoir des webhooks
 
-A redirect to `successUrl` only tells you the customer finished the
-approval flow in their browser — it is not authoritative proof of payment.
-Use webhooks to know for certain when a payment is confirmed.
+Une redirection vers `successUrl` indique seulement que le client a
+terminé le parcours d'approbation dans son navigateur — ce n'est pas une
+preuve faisant foi du paiement. Utilisez les webhooks pour savoir avec
+certitude quand un paiement est confirmé.
 
-## Requirements
+## Prérequis
 
-- A public HTTP **POST** endpoint to receive webhooks.
+- Un point de terminaison HTTP **POST** public pour recevoir les webhooks.
 
 :::warning
-KartaPay does not provide any security layer for this merchant public
-endpoint. You are responsible for securing it — see [Verify Webhook
-Signatures](./verify-webhook-signatures).
+KartaPay ne fournit aucune couche de sécurité pour ce point de terminaison
+public du marchand. Vous êtes responsable de sa sécurisation — voir
+[Vérifier la signature des webhooks](./verify-webhook-signatures).
 :::
 
-## Configure a webhook
+## Configurer un webhook
 
-In the **Access** section of your [KartaPay
-dashboard](/guide/dashboard-overview), add one or more webhook URLs. You
-can register multiple webhooks to receive updates on payment status
-changes.
+Dans la section **Access** de votre [tableau de bord
+KartaPay](/guide/dashboard-overview), ajoutez une ou plusieurs URLs de
+webhook. Vous pouvez enregistrer plusieurs webhooks pour recevoir les mises
+à jour de statut des paiements.
 
-## Payload
+## Contenu
 
 ```
 HTTP POST https://merchant.com/api/notifications
@@ -53,5 +54,6 @@ KartaPay-Signature: 022dec5b0a7ad7135dfe3a14b3dd52f3961e3f1341628fded401d178ac41
 }
 ```
 
-Always verify the `KartaPay-Signature` header before trusting the payload
-— see [Verify Webhook Signatures](./verify-webhook-signatures).
+Vérifiez toujours l'en-tête `KartaPay-Signature` avant de faire confiance
+au contenu — voir [Vérifier la signature des
+webhooks](./verify-webhook-signatures).

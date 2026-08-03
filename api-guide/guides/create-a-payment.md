@@ -2,21 +2,24 @@
 sidebar_position: 1
 ---
 
-# Create a Payment
+# Créer un paiement
 
-## Requirements
+## Prérequis
 
-- A public HTTP GET endpoint to receive **successful** callbacks.
-- A public HTTP GET endpoint to receive **cancellation** callbacks.
-- A unique `clientId` you generate per payment, used to reconcile the
-  payment between your system and KartaPay.
+- Un point de terminaison HTTP GET public pour recevoir les callbacks de
+  **succès**.
+- Un point de terminaison HTTP GET public pour recevoir les callbacks
+  d'**annulation**.
+- Un `clientId` unique que vous générez par paiement, utilisé pour
+  rapprocher le paiement entre votre système et KartaPay.
 
 :::warning
-KartaPay does not provide any security layer for these merchant public
-endpoints. You are responsible for securing them.
+KartaPay ne fournit aucune couche de sécurité pour ces points de
+terminaison publics du marchand. Vous êtes responsable de leur
+sécurisation.
 :::
 
-## Flow
+## Déroulement
 
 ```mermaid
 sequenceDiagram
@@ -33,11 +36,12 @@ sequenceDiagram
     UserAgent-->>Customer: display KartaPay submission page
 ```
 
-1. Obtain an access token (see [Authentication](../getting-started/authentication)).
-2. `POST` a payment request to `/v1/payments`.
-3. Redirect the customer to the `submitUrl` from the response.
+1. Obtenez un jeton d'accès (voir
+   [Authentification](../getting-started/authentication)).
+2. Envoyez une requête `POST` de paiement à `/v1/payments`.
+3. Redirigez le client vers le `submitUrl` renvoyé dans la réponse.
 
-## Request
+## Requête
 
 ```bash
 curl --request POST \
@@ -59,7 +63,7 @@ curl --request POST \
   }'
 ```
 
-## Response
+## Réponse
 
 ```json
 {
@@ -84,8 +88,8 @@ curl --request POST \
 }
 ```
 
-Redirect the customer to `data.billing.submitUrl` to complete the payment
-with their chosen provider (e.g. Holo, MVola).
+Redirigez le client vers `data.billing.submitUrl` pour finaliser le
+paiement avec le fournisseur de son choix (par ex. Holo, MVola).
 
-Continue to [Handle Cancel &
-Approve](./handle-cancel-and-approve) to see what happens next.
+Continuez vers [Gérer l'annulation et
+l'approbation](./handle-cancel-and-approve) pour voir la suite.

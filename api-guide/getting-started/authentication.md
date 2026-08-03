@@ -2,14 +2,14 @@
 sidebar_position: 1
 ---
 
-# Authentication
+# Authentification
 
-KartaPay uses OAuth2 `client_credentials` (OIDC) for API authentication.
-Create a JWT key in the **Access** section of your [KartaPay
-dashboard](/guide/dashboard-overview) to get a **Client ID** and **Client
-Secret**.
+KartaPay utilise OAuth2 `client_credentials` (OIDC) pour l'authentification
+à l'API. Créez une clé JWT dans la section **Access** de votre [tableau de
+bord KartaPay](/guide/dashboard-overview) pour obtenir un **Client ID** et
+un **Client Secret**.
 
-## Request a token
+## Demander un jeton
 
 ```bash
 curl --location 'https://auth.kartapay.me/staging/token' \
@@ -19,7 +19,7 @@ curl --location 'https://auth.kartapay.me/staging/token' \
   --data-urlencode 'grant_type=client_credentials'
 ```
 
-## Response
+## Réponse
 
 ```json
 {
@@ -32,10 +32,10 @@ curl --location 'https://auth.kartapay.me/staging/token' \
 }
 ```
 
-The token expires after **1 hour** (`expires_in: 3600`). Request a new
-token when it expires — there is no refresh token (`refresh_expires_in`
-is always `0`).
+Le jeton expire après **1 heure** (`expires_in: 3600`). Demandez un nouveau
+jeton lorsqu'il expire — il n'y a pas de jeton de rafraîchissement
+(`refresh_expires_in` vaut toujours `0`).
 
-Use the `access_token` as a `Bearer` token in the `Authorization` header
-of every KartaPay API request (see [Environments &
+Utilisez le `access_token` comme jeton `Bearer` dans l'en-tête
+`Authorization` de chaque requête à l'API KartaPay (voir [Environnements et
 URLs](./environments)).

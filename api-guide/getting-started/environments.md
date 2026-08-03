@@ -2,31 +2,33 @@
 sidebar_position: 2
 ---
 
-# Environments & Base URLs
+# Environnements et URLs de base
 
-| Purpose | Production | Staging |
+| Usage | Production | Staging |
 |---|---|---|
 | Dashboard | https://dashboard.kartapay.me | https://dashboard-staging.kartapay.me |
 | API | https://api.kartapay.me | https://api-staging.kartapay.me |
-| Checkout (submitUrl host) | https://checkout.kartapay.me | https://checkout-staging.kartapay.me |
+| Checkout (hôte de submitUrl) | https://checkout.kartapay.me | https://checkout-staging.kartapay.me |
 
-Auth is different: it uses a **single host** (`auth.kartapay.me`) with the
-environment as a path segment, not a separate staging subdomain:
+L'authentification fonctionne différemment : elle utilise un **hôte
+unique** (`auth.kartapay.me`) avec l'environnement en tant que segment de
+chemin, et non un sous-domaine de staging distinct :
 
-| Purpose | Production | Staging |
+| Usage | Production | Staging |
 |---|---|---|
-| Auth (token) | `https://auth.kartapay.me/production/token` | `https://auth.kartapay.me/staging/token` |
+| Auth (jeton) | `https://auth.kartapay.me/production/token` | `https://auth.kartapay.me/staging/token` |
 
-See [Authentication](./authentication) for a full working example.
+Voir [Authentification](./authentication) pour un exemple complet
+fonctionnel.
 
-All requests should include:
+Toutes les requêtes doivent inclure :
 
 ```
 Accept: application/json
-Accept-Language: fr-FR   # or another supported locale, optional
+Accept-Language: fr-FR   # ou une autre locale prise en charge, optionnel
 Authorization: Bearer <access_token>
 Content-Type: application/json
 ```
 
-Continue to [Create a Payment](../guides/create-a-payment) to make your
-first API call.
+Continuez vers [Créer un paiement](../guides/create-a-payment) pour
+effectuer votre premier appel API.

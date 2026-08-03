@@ -32,8 +32,8 @@ const config: Config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en', 'fr'],
+    defaultLocale: 'fr',
+    locales: ['fr', 'en'],
   },
 
   markdown: {
@@ -108,14 +108,14 @@ const config: Config = {
           docsPluginId: 'default',
           sidebarId: 'userGuideSidebar',
           position: 'left',
-          label: 'User Guide',
+          label: 'Guide utilisateur',
         },
         {
           type: 'docSidebar',
           docsPluginId: 'api-guide',
           sidebarId: 'apiGuideSidebar',
           position: 'left',
-          label: 'API Guide',
+          label: 'Guide API',
         },
         {
           type: 'localeDropdown',
@@ -132,7 +132,7 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Documentation',
           items: [
             {
               label: 'Introduction',
@@ -141,7 +141,7 @@ const config: Config = {
           ],
         },
         {
-          title: 'More',
+          title: 'Plus',
           items: [
             {
               label: 'GitHub',
@@ -150,7 +150,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Kartalys. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Kartalys. Créé avec Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

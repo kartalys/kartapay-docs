@@ -2,16 +2,16 @@
 sidebar_position: 2
 ---
 
-# Create a Merchant Account
+# Créer un compte marchand
 
-Begin by creating a merchant account in KartaPay. Use the link for your
-environment:
+Commencez par créer un compte marchand dans KartaPay. Utilisez le lien
+correspondant à votre environnement :
 
-| Environment | URL |
+| Environnement | URL |
 |---|---|
 | Production | https://dashboard.kartapay.me |
 | Staging | https://dashboard-staging.kartapay.me |
 
-Once your account is created and you're logged in, continue to [Connect a
-Payment Provider](./connect-a-payment-provider) to link the payment
-providers your customers will use.
+Une fois votre compte créé et après vous être connecté, continuez vers
+[Connecter un fournisseur de paiement](./connect-a-payment-provider) pour
+lier les fournisseurs de paiement que vos clients utiliseront.
