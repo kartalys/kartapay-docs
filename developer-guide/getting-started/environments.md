@@ -15,7 +15,7 @@ chemin, et non un sous-domaine de staging distinct :
 
 | Usage | Production | Staging |
 |---|---|---|
-| Auth (jeton) | `https://auth.kartapay.me/production/token` | `https://auth.kartapay.me/staging/token` |
+| Auth (jeton) | `https://auth.kartapay.me/prod/token` | `https://auth.kartapay.me/staging/token` |
 
 Voir [Authentification](./authentication) pour un exemple complet
 fonctionnel.
