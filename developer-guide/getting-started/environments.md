@@ -20,6 +20,14 @@ chemin, et non un sous-domaine de staging distinct :
 Voir [Authentification](./authentication) pour un exemple complet
 fonctionnel.
 
+:::info[Paiements de test en staging]
+L'environnement de staging simule des paiements réels sans jamais déplacer
+d'argent : aucun des comptes n'y est réel. Pour vous permettre de tester
+sans délai, un compte MVola factice y est activé par défaut — vous pouvez
+donc suivre le [guide de création d'un paiement](../guides/create-a-payment)
+immédiatement, sans configurer de module au préalable.
+:::
+
 Toutes les requêtes doivent inclure :
 
 ```

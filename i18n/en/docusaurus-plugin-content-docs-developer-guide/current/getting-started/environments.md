@@ -18,6 +18,14 @@ environment as a path segment, not a separate staging subdomain:
 
 See [Authentication](./authentication) for a full working example.
 
+:::info[Test payments on staging]
+Staging simulates real payments without ever moving real money — none of
+the accounts there are real. To let you start testing right away, a fake
+MVola account is activated by default, so you can follow the
+[create a payment guide](../guides/create-a-payment) immediately without
+setting up a module first.
+:::
+
 All requests should include:
 
 ```

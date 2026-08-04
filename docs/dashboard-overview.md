@@ -31,6 +31,14 @@ Utilisée pour connecter des fournisseurs de paiement (Holo, MVola) à votre
 compte marchand — voir [Connecter un fournisseur de
 paiement](./connect-a-payment-provider).
 
+:::info[Paiements de test en staging]
+L'environnement de staging simule des paiements réels sans jamais déplacer
+d'argent : aucun des comptes n'y est réel. Pour vous permettre de tester
+sans délai, un compte MVola factice y est activé par défaut — vous pouvez
+donc suivre le [guide de création d'un paiement](/developer-guide/guides/create-a-payment)
+immédiatement, sans configurer de module au préalable.
+:::
+
 :::tip[Étape suivante]
 Passez en revue la [checklist de mise en production](./going-live-checklist)
 avant de basculer votre intégration en production.

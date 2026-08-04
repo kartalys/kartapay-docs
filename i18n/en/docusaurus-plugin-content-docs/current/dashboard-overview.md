@@ -28,6 +28,14 @@ Signatures](/developer-guide/guides/verify-webhook-signatures).
 Used to connect payment providers (Holo, MVola) to your merchant account —
 see [Connect a Payment Provider](./connect-a-payment-provider).
 
+:::info[Test payments on staging]
+Staging simulates real payments without ever moving real money — none of
+the accounts there are real. To let you start testing right away, a fake
+MVola account is activated by default, so you can follow the
+[create a payment guide](/developer-guide/guides/create-a-payment)
+immediately without setting up a module first.
+:::
+
 :::tip Next step
 Review the [going live checklist](./going-live-checklist) before switching
 your integration to production.
