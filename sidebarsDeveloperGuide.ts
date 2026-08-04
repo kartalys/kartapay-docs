@@ -9,8 +9,8 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Prise en main',
       items: [
-        'getting-started/authentication',
         'getting-started/environments',
+        'getting-started/authentication',
       ],
     },
     {
