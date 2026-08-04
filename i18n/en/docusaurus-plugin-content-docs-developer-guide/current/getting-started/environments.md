@@ -14,7 +14,7 @@ environment as a path segment, not a separate staging subdomain:
 
 | Purpose | Production | Staging |
 |---|---|---|
-| Auth (token) | `https://auth.kartapay.me/production/token` | `https://auth.kartapay.me/staging/token` |
+| Auth (token) | `https://auth.kartapay.me/prod/token` | `https://auth.kartapay.me/staging/token` |
 
 See [Authentication](./authentication) for a full working example.
 

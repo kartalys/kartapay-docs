@@ -10,7 +10,7 @@ production. Confirm:
 - [ ] You are using the **production** base URLs (`api.kartapay.me`,
       `dashboard.kartapay.me`) everywhere, not staging. For auth, the host
       is always `auth.kartapay.me` — make sure the URL **path** is
-      `/production/token`, not `/staging/token` (see
+      `/prod/token`, not `/staging/token` (see
       [Environments](/developer-guide/getting-started/environments)).
 - [ ] Your `successUrl` and `cancelUrl` endpoints are publicly reachable
       over HTTPS.

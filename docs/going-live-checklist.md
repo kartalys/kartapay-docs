@@ -11,7 +11,7 @@ staging vers la production. Vérifiez que :
       (`api.kartapay.me`, `dashboard.kartapay.me`), et non celles de
       staging. Pour l'authentification, l'hôte est toujours
       `auth.kartapay.me` — assurez-vous que le **chemin** de l'URL est bien
-      `/production/token`, et non `/staging/token` (voir
+      `/prod/token`, et non `/staging/token` (voir
       [Environnements](/developer-guide/getting-started/environments)).
 - [ ] Vos points de terminaison `successUrl` et `cancelUrl` sont
       accessibles publiquement en HTTPS.
