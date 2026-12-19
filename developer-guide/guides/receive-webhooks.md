@@ -57,6 +57,27 @@ KartaPay-Signature: 022dec5b0a7ad7135dfe3a14b3dd52f3961e3f1341628fded401d178ac41
 Vérifiez toujours l'en-tête `KartaPay-Signature` avant de faire confiance
 au contenu.
 
+## Paiement MVola sans réponse ou tardif
+
+Un paiement MVola passe au statut `processing` dès que la demande arrive
+sur le téléphone du client : il ne peut plus être annulé. Le paiement
+renvoyé par l'API (pas le webhook) porte un champ `expiresAt`, qui
+indique jusqu'à quand KartaPay attend la réponse de MVola.
+
+- **Sans réponse :** peu après `expiresAt`, KartaPay demande le statut du
+  paiement à MVola. S'il n'est toujours pas confirmé, le paiement passe en
+  `failed` et vous recevez un webhook `payment.failed`, comme pour un
+  paiement refusé. Si MVola est injoignable, le paiement reste en
+  `processing` jusqu'à sa réponse.
+- **Débit tardif :** si MVola débite le client après que le paiement a
+  échoué ou a été annulé, le paiement passe en `late` et vous recevez un
+  webhook `payment.late`. Ce statut est final : le paiement ne passera
+  jamais en `completed`. Remboursez le client ou honorez la commande
+  manuellement.
+
+Fondez vos décisions sur le champ `status`, couvert par la
+[signature](./verify-webhook-signatures), plutôt que sur `topic`.
+
 :::tip[Étape suivante]
 Implémentez la [vérification de la signature des
 webhooks](./verify-webhook-signatures) avant de traiter un seul événement
