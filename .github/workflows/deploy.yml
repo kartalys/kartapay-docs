@@ -3,6 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # The API Reference is built from kartapay-api-spec: rebuild by hand when only the spec changed.
+  workflow_dispatch:
 
 permissions:
   contents: read
