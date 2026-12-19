@@ -55,6 +55,25 @@ KartaPay-Signature: 022dec5b0a7ad7135dfe3a14b3dd52f3961e3f1341628fded401d178ac41
 
 Always verify the `KartaPay-Signature` header before trusting the payload.
 
+## MVola payment without answer or late
+
+An MVola payment moves to `processing` as soon as the request reaches the
+customer's phone: it can no longer be canceled. Its `expiresAt` field tells
+until when KartaPay waits for MVola's answer.
+
+- **No answer:** shortly after `expiresAt`, KartaPay asks MVola for the
+  payment status. If it is still not confirmed, the payment moves to
+  `failed` and you receive a `payment.failed` webhook, as for a declined
+  payment. If MVola cannot be reached, the payment stays `processing` until
+  it answers.
+- **Late debit:** if MVola debits the customer after the payment failed or
+  was canceled, the payment moves to `late` and you receive a
+  `payment.late` webhook. This status is final: the payment never moves to
+  `completed`. Refund the customer or fulfill the order by hand.
+
+Base your decisions on the `status` field, covered by the
+[signature](./verify-webhook-signatures), rather than on `topic`.
+
 :::tip Next step
 Implement [webhook signature verification](./verify-webhook-signatures)
 before processing a single event in production.
