@@ -60,8 +60,9 @@ au contenu.
 ## Paiement MVola sans réponse ou tardif
 
 Un paiement MVola passe au statut `processing` dès que la demande arrive
-sur le téléphone du client : il ne peut plus être annulé. Son champ
-`expiresAt` indique jusqu'à quand KartaPay attend la réponse de MVola.
+sur le téléphone du client : il ne peut plus être annulé. Le paiement
+renvoyé par l'API (pas le webhook) porte un champ `expiresAt`, qui
+indique jusqu'à quand KartaPay attend la réponse de MVola.
 
 - **Sans réponse :** peu après `expiresAt`, KartaPay demande le statut du
   paiement à MVola. S'il n'est toujours pas confirmé, le paiement passe en

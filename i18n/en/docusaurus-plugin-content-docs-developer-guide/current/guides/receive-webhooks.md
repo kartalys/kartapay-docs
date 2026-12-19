@@ -58,8 +58,9 @@ Always verify the `KartaPay-Signature` header before trusting the payload.
 ## MVola payment without answer or late
 
 An MVola payment moves to `processing` as soon as the request reaches the
-customer's phone: it can no longer be canceled. Its `expiresAt` field tells
-until when KartaPay waits for MVola's answer.
+customer's phone: it can no longer be canceled. The payment returned by the
+API (not the webhook) carries an `expiresAt` field, which tells until when
+KartaPay waits for MVola's answer.
 
 - **No answer:** shortly after `expiresAt`, KartaPay asks MVola for the
   payment status. If it is still not confirmed, the payment moves to
